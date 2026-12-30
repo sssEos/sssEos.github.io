@@ -1,4 +1,4 @@
----
+<img width="468" height="14" alt="image" src="https://github.com/user-attachments/assets/4c501ee0-fdfc-4650-bbc0-c46fd07ad6a6" />---
 layout: archive
 title: ""
 permalink: /publications/
@@ -303,7 +303,7 @@ author_profile: true
     </li>
 
   <li>
-      Finalist, Best Student Paper Award, Service Science, INFORMS 2026 
+      Finalist, IBM Best Student Paper Award Competition, Service Science, INFORMS 2026 
     </li>
 
    <li>
